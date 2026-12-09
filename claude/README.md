@@ -1,1 +1,1 @@
-Claude only commits all the changes under claude folder only.
+Claude only commits all the changes under Claude folder only.
